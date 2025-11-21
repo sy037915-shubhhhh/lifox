@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  height: 100vh;
+  width: 100%;
+
+}
+.card{
+  position: absolute;
+   top: 10%;
+   left: 4%;
+  height: 250px;
+  width: 200px;
+  background-color: aqua;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.card img{
+  position: relative;
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+}
+.card h1{
+  position: absolute;
+  left: 10%;
+  font-size: 30px;
+}
+.card i { 
+  position: absolute;
+   top: 50%;
+    left: 50%;
+     opacity: 0;
+      font-size: 60px;
+      background-image: url(https://images.pexels.com/photos/9754/mountains-clouds-forest-fog.jpg?cs=srgb&dl=pexels-creative-vix-9754.jpg&fm=jpg);
+    
+        background-clip: text; 
+         -webkit-background-clip: text;   
+          transform: translate(-50% -50%) scale(0) rotate(0); 
+           transition: all cubic-bezier(.5,1.4,.82,1.22) 0.4s;  } 
+           
+           .card{
+  /* position: relative; */
+  height: 250px;
+  width: 200px;
+  background-color: aqua;
+  overflow: hidden;
+}
+.card img{
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+}
+.card h1{
+  position: absolute;
+  right: 20%;
+  font-size: 30px;
+}
+.card i { 
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  opacity: 0;
+  font-size: 60px;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdZDVb6Sfvj0ynER1FrFAb1Xhqls1Jb1zfSjeguqfuQVzP7SmilTGCHDSL5nuiM8MU8wo&usqp=CAU);
+  background-clip: text; 
+  -webkit-background-clip: text;  
+  /* color: transparent;  */
+  transform: translate(-50%, -50%) scale(0); 
+  transition: all cubic-bezier(.5,1.4,.82,1.22) 0.4s;  } 
+ .card2{
+  height: 250px;
+  width: 200px;
+  position: absolute;
+  left: 35%;
+  top: 20%;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: antiquewhite;
+ }
+ .card2 img{
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+ }
+ .card2 i{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 40px;
+  opacity: 0;
+      font-size: 60px;
+       background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdZDVb6Sfvj0ynER1FrFAb1Xhqls1Jb1zfSjeguqfuQVzP7SmilTGCHDSL5nuiM8MU8wo&usqp=CAU);
+    
+        background-clip: text; 
+         -webkit-background-clip: text;  
+        color: transparent; 
+          transform: translate(-50%, -50%) scale(0); 
+           transition: all cubic-bezier(.5,1.4,.82,1.22) 0.4s;  } 
+ 
+ .card2 h1{
+  position: absolute;
+  right: 20%;
+  font-size: 30px;
+ }
+ .card3{
+  position: relative;
+  height: 250px;
+  width: 200px;
+  position: absolute;
+  right: 10%;
+  top: 10%;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: red;
+ }
+ .card3 img{
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+ }
+ .card3 i{
+  font-size: 40px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  opacity: 0;
+      font-size: 60px;
+      background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxLJlnT1DcnLJJrDVbmdO91B4o7lJGDrdU-Q&s);
+        background-clip: text; 
+         -webkit-background-clip: text;  
+        color: transparent; 
+          transform: translate(-50%, -50%) scale(0); 
+           transition: all cubic-bezier(.5,1.4,.82,1.22) 0.4s; 
+           }  
